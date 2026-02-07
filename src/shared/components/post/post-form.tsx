@@ -23,7 +23,7 @@ import {
   SearchResponse,
 } from "lemmy-js-client";
 import {
-  archiveTodayUrl,
+  // archiveTodayUrl,
   ghostArchiveUrl,
   postMarkdownFieldCharacterLimit,
   relTags,
@@ -498,6 +498,7 @@ export class PostForm extends Component<PostFormProps, PostFormState> {
                 >
                   ghostarchive.org {I18NextService.i18n.t("archive_link")}
                 </a>
+                {/* Abusing their users for DDoS: https://feddit.org/post/25004491
                 <a
                   href={`${archiveTodayUrl}/${getQueryString({ run: "1", url })}`}
                   className="me-2 d-inline-block float-right text-muted small fw-bold"
@@ -505,6 +506,7 @@ export class PostForm extends Component<PostFormProps, PostFormState> {
                 >
                   archive.today {I18NextService.i18n.t("archive_link")}
                 </a>
+                */}
               </div>
             )}
           </div>
